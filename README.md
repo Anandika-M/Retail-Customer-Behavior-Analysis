@@ -50,9 +50,4 @@ We loaded 8 distinct tables into our local SQLite database:
 - **Payment Preferences**: Credit cards are overwhelmingly the most popular payment method among customers.
 - **Delivery Bottlenecks**: Late delivery rates saw a sharp increase in early 2018, indicating potential logistical strain as order volumes scaled.
 
-## Screenshots
 
-*(Placeholder for screenshots of the dashboard. Add your images here once the app is running!)*
-
-![Business Overview](path/to/screenshot1.png)
-![Revenue Analysis](path/to/screenshot2.png)
